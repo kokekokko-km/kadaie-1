@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kadaie-1"
+version = "0.1.0"
+description = "CLI for calculating the percentage of PDB SEQRES records with sequence length below or equal to a cutoff."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+kadaie_1 = "kadaie_1.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kadaie_1"]
